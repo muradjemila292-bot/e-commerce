@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Detail</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="product.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        <p>MixMart<i class="fa-solid fa-cart-shopping"></i></p>
+      </div>
+      <div class="search">
+        <select id="category">
+          <option value="all">All</option>
+          <option value="electronics">Electronics</option>
+          <option value="shoes">Shoes</option>
+          <option value="clothing">Clothing</option>
+          <option value="beauty">Beauty</option>
+          <option value="food">Food</option>
+          <option value="home">Home</option>
+        </select>
+        <input type="text" placeholder="Search products" />
+        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+      <div class="cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="badge" class="badge"></span>
+      </div>
+    </nav>
+    <div class="product-detail" id="product-detail">
+      <div><img id="product-img" src="" alt="product image" /></div>
+      <div class="details">
+        <h1 id="pro-name"></h1>
+        <small id="pro-category"></small>
+        <p id="pro-price"></p>
+        <p id="pro-desc"></p>
+        <button id="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+    <script src="products.js"></script>
+    <script src="product.js"></script>
+  </body>
+</html>
